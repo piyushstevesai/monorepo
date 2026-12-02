@@ -1,0 +1,19 @@
+{
+  "name": "monorepo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "android:ecommerce": "npm run android --workspace=ecommerce",
+    "android:officeManagement": "npm run android --workspace=officeManagement -- --port 8082 --deviceId emulator-5554",
+    "ios:officeManagement": "npm run ios --workspace=officeManagement -- --port 8082",
+    "ios:ecommerce": "npm run ios --workspace=ecommerce"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
