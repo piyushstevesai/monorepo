@@ -1,11 +1,11 @@
 
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, TouchableOpacity } from 'react-native';
 
 const Button = ({ title = "", btnStyle = {} }) => {
     return (
-        <View style={[styles.container, btnStyle]}>
+        <TouchableOpacity activeOpacity={0.8} style={[styles.container, btnStyle]}>
             <Text style={styles.buttonText}>{title}</Text>
-        </View>
+        </TouchableOpacity>
     );
 };
 
